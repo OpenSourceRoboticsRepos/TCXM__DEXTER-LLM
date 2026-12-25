@@ -221,6 +221,10 @@ pause, one to two plans per Factory run ended 8 to 15 s later than the best ones
 impossible one (`T_max = -1`), and the task was removed from the list. When strategies without a schedule count as infinitely late, the possible one is chosen.
 `-e REMARKS=1` (`docker/check_remarks.py`) shows this and the free time in a few seconds.
 
+**Test of this branch.** The default demo was run twice from fresh clones of the pushed branch. First: 549 s, arctic mission complete after 332.5 s with 3 `recover`
+commands (the output of this run was not kept). Second, with a build from zero: 474 s, mission complete after 240.5 s **without any help**, no rule broken in 36
+subtasks. So robots got stuck in 12 of 15 runs in total.
+
 ## Reviewer note (2026-12-25)
 
 - **Summary corrected:** 448.6 s was the better of two runs with the event order of the video; the other took 742.5 s. The headline now gives both.
